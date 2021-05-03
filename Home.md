@@ -38,5 +38,5 @@ Wireframes for Verification Widget
 
 10. show info panel
 
-![show info panel](https://github.com/ubirch/ubirch-hugo-playground/blob/main/docs/wireframes/ubirch-verification-widget_1o.png)
+![show info panel](https://github.com/ubirch/ubirch-hugo-playground/blob/main/docs/wireframes/ubirch-verification-widget_10.png)
 
