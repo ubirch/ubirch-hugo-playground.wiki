@@ -1,5 +1,13 @@
 Wireframes for Verification Widget
 
+0. General Page setup
+
+Please change the look of the footer like this:
+![wireframe general page setup with overlay](https://github.com/ubirch/ubirch-hugo-playground/blob/main/docs/wireframes/ubirch-verification-widget_10.jpg)
+
+![wireframe general page setup without overlay](https://github.com/ubirch/ubirch-hugo-playground/blob/main/docs/wireframes/ubirch-verification-widget_11.jpg)
+
+
 1. checking form data from URL
 
 ![checking form data from URL](https://github.com/ubirch/ubirch-hugo-playground/blob/main/docs/wireframes/ubirch-verification-widget_01.jpg)
